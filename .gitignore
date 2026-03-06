@@ -1,0 +1,12 @@
+target/
+*.class
+*.log
+reports/extent-reports/
+reports/allure-results/
+reports/screenshots/
+reports/cucumber-reports/
+logs/
+.idea/
+*.iml
+.DS_Store
+allure-report/

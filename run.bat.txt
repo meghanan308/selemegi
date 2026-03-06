@@ -1,0 +1,2 @@
+cd C:\Users\Win\Downloads\demoqa-bdd-automation-16\demoqa-bdd-automation
+mvn test
